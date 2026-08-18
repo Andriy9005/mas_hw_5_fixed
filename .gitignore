@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/*.md
+!output/.gitkeep
+
+# Generated vector index
+faiss_index/index.faiss
+faiss_index/index.pkl
+faiss_index/manifest.json
